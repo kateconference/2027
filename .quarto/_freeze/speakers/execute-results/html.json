@@ -1,0 +1,15 @@
+{
+  "hash": "0c7c22230ff9d957c53999bbf6ce92a9",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Speakers\"\nsubtitle: \"Plenary & Featured Speakers\"\n---\n\n\n::: {.cell .column-page}\n::: {.cell-output-display}\n\n```{=html}\n<div class=\"speaker-grid\">\n<div class=\"speaker-card\">\n<div class=\"speaker-initials\">SN</div>\n<span class=\"speaker-role\">Plenary Speaker</span>\n<h3>Speaker Name</h3>\n<p class=\"speaker-aff\">University, Country</p>\n<p class=\"speaker-talk\">“Title of the plenary talk (TBA)”</p>\n<details>\n<summary>Biography</summary>\n<p>A short biography of the speaker goes here (about 80–120 words).\n</p>\n</details>\n</div>\n<div class=\"speaker-card\">\n<div class=\"speaker-initials\">SS</div>\n<span class=\"speaker-role\">Plenary Speaker</span>\n<h3>Second Speaker</h3>\n<p class=\"speaker-aff\">University, Country</p>\n<p class=\"speaker-talk\">“Title of the plenary talk (TBA)”</p>\n<details>\n<summary>Biography</summary>\n<p>A short biography of the speaker goes here.\n</p>\n</details>\n</div>\n<div class=\"speaker-card\">\n<div class=\"speaker-initials\">FS</div>\n<span class=\"speaker-role\">Featured Speaker</span>\n<h3>Featured Speaker</h3>\n<p class=\"speaker-aff\">University, Korea</p>\n<p class=\"speaker-talk\">“Title TBA”</p>\n</div>\n</div>\n```\n\n:::\n:::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

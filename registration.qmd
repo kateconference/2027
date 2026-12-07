@@ -1,0 +1,35 @@
+---
+title: "Registration"
+subtitle: "Early-bird registration closes June 4, 2027"
+---
+
+[Register Online]({{< var links.registration_form >}}){.btn .btn-teal .btn-lg}
+
+## Registration Fees
+
+| Category | Early Bird (~ June 4) | Regular / On-site |
+|:--|--:|--:|
+| KATE Member | ₩ TBA | ₩ TBA |
+| Non-member | ₩ TBA | ₩ TBA |
+| Graduate Student | ₩ TBA | ₩ TBA |
+| International Participant | TBA | TBA |
+
+: {.table}
+
+## Payment
+
+::: {.info-card}
+**사전 등록:** ~ 2027년 6월 4일(금)<br>
+**입금 계좌:** {{< var bank.name_ko >}} {{< var bank.account >}} ({{< var bank.holder_ko >}})<br>
+입금 시 확인을 위해 **'성함+소속'**으로 입금 부탁드립니다.
+:::
+
+::: {.info-card}
+**Early Bird:** ~ June 4 (Fri), 2027<br>
+**Bank Transfer:** {{< var bank.name_en >}} {{< var bank.account >}} ({{< var bank.holder_en >}})<br>
+Please include your **name and affiliation** with the payment for identification.
+:::
+
+If you are unable to access the online form, please email
+[{{< var contact.email >}}](mailto:{{< var contact.email >}}) with your name,
+affiliation, and registration category.

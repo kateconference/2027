@@ -1,0 +1,132 @@
+---
+pagetitle: "KATE 2027 International Conference"
+page-layout: custom
+---
+
+```{r setup}
+library(htmltools)
+v <- yaml::read_yaml("_variables.yml")
+```
+
+::::: {.hero}
+:::: {.container-xl .hero-inner}
+
+[{{< var conf.name >}}]{.eyebrow}
+
+::: {.hero-title}
+{{< var conf.theme >}}
+:::
+
+::: {.hero-meta}
+[[]{.bi .bi-calendar3} {{< var conf.date >}}]{.meta-pill}
+[[]{.bi .bi-geo-alt} {{< var conf.venue >}}, {{< var conf.city >}}]{.meta-pill}
+:::
+
+::: {.hero-actions}
+[Call for Papers](call-for-papers.qmd){.btn .btn-gold .btn-lg}
+[Register Now](registration.qmd){.btn .btn-ghost .btn-lg}
+[Program](program.qmd){.btn .btn-ghost .btn-lg}
+:::
+
+```{r countdown}
+units <- c(days = "Days", hours = "Hours", mins = "Min", secs = "Sec")
+div(class = "countdown", `data-countdown` = v$conf$date_iso,
+    Map(function(k, lab) div(class = "cd-unit",
+          span(class = "cd-num", `data-unit` = k, "--"),
+          span(class = "cd-label", lab)),
+        names(units), units))
+```
+
+::::
+:::::
+
+::::: {.section}
+:::: {.container-xl}
+::: {.row .g-5 .align-items-start}
+
+::: {.col-lg-6}
+[About the Conference]{.section-label}
+
+## Welcome to KATE 2027
+
+::: {.lead-text}
+The Korea Association of Teachers of English (KATE) warmly invites researchers,
+teachers, and graduate students from around the world to the 2027 KATE
+International Conference. Join us for plenary talks, paper presentations,
+and conversations shaping the future of English language education.
+:::
+:::
+
+::: {.col-lg-6}
+[Key Dates]{.section-label}
+
+## Important Dates
+
+```{r dates}
+fmt <- function(d) format(as.Date(d), "%b %d, %Y")
+tags$ul(class = "dates",
+  lapply(v$important_dates, function(x)
+    tags$li(class = "date-item", `data-date` = x$date,
+      span(class = "date-when", fmt(x$date)),
+      span(class = "date-what", x$label))))
+```
+:::
+
+:::
+::::
+:::::
+
+::::: {.section .section-alt}
+:::: {.container-xl}
+[Explore]{.section-label}
+
+## Conference at a Glance
+
+:::: {.feature-grid}
+
+::: {.feature-card}
+[]{.bi .bi-mic}
+
+### [Speakers](speakers.qmd){.stretched-link}
+
+Meet our plenary and featured speakers.
+:::
+
+::: {.feature-card}
+[]{.bi .bi-calendar-week}
+
+### [Program](program.qmd){.stretched-link}
+
+Full schedule of sessions and talks.
+:::
+
+::: {.feature-card}
+[]{.bi .bi-ticket-perforated}
+
+### [Registration](registration.qmd){.stretched-link}
+
+Fees, deadlines, and payment details.
+:::
+
+::: {.feature-card}
+[]{.bi .bi-pin-map}
+
+### [Venue & Travel](venue.qmd){.stretched-link}
+
+Directions, maps, and travel tips.
+:::
+
+::::
+::::
+:::::
+
+::::: {.section}
+:::: {.container-xl}
+::: {.org-band}
+Hosted by **The Korea Association of Teachers of English (KATE)**<br>
+<small>Publisher of *English Teaching* (Scopus-indexed)</small>
+
+[Visit kate.or.kr →](http://www.kate.or.kr){.btn .btn-teal}
+:::
+::::
+:::::

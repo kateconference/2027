@@ -1,0 +1,23 @@
+{
+  "contact.qmd": {
+    "contact.html": "5f9ce544"
+  },
+  "speakers.qmd": {
+    "speakers.html": "0b39fc2c"
+  },
+  "venue.qmd": {
+    "venue.html": "d4c4030b"
+  },
+  "call-for-papers.qmd": {
+    "call-for-papers.html": "afd67614"
+  },
+  "index.qmd": {
+    "index.html": "978f1b2a"
+  },
+  "program.qmd": {
+    "program.html": "e07b8657"
+  },
+  "registration.qmd": {
+    "registration.html": "05adae64"
+  }
+}

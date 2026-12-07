@@ -1,0 +1,26 @@
+---
+title: "Contact"
+subtitle: "Questions about the conference? We're here to help."
+---
+
+::: {.info-card}
+**Conference Secretariat**<br>
+[]{.bi .bi-envelope} [{{< var contact.email >}}](mailto:{{< var contact.email >}})
+:::
+
+## Organizing Committee
+
+| Role | Name | Affiliation |
+|:--|:--|:--|
+| President | TBA | TBA |
+| Conference Chair | TBA | TBA |
+| Program Chair | TBA | TBA |
+| General Secretary | TBA | TBA |
+
+: {.table}
+
+## About KATE
+
+The Korea Association of Teachers of English (KATE) publishes
+*English Teaching* ([journal.kate.or.kr](https://journal.kate.or.kr/)).
+Visit [www.kate.or.kr](http://www.kate.or.kr) for more information.

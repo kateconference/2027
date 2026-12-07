@@ -1,0 +1,30 @@
+---
+title: "Program"
+subtitle: "{{< var conf.date >}} · {{< var conf.venue >}}"
+---
+
+[[]{.bi .bi-file-earmark-pdf} Download Full Program (PDF)]({{< var links.program_pdf >}}){.btn .btn-teal}
+
+```{r}
+library(htmltools)
+prog <- read.csv("data/program.csv", colClasses = "character",
+                 fileEncoding = "UTF-8", na.strings = character(0))
+has <- function(x) !is.na(x) && nzchar(x)
+
+div(class = "program",
+  lapply(seq_len(nrow(prog)), function(i) {
+    r <- prog[i, ]
+    div(class = paste("prog-row", paste0("type-", tolower(r$type))),
+      div(class = "prog-time", r$start,
+          if (has(r$end)) span(class = "prog-end", paste("–", r$end))),
+      div(class = "prog-body",
+          span(class = "prog-tag", r$type),
+          h3(r$title),
+          if (has(r$detail)) p(r$detail),
+          if (has(r$room)) span(class = "prog-room", tags$i(class = "bi bi-geo-alt"), r$room)))
+  }))
+```
+
+::: {.info-card}
+The program is subject to change. Detailed session schedules will be posted here and in the PDF above.
+:::

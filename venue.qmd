@@ -1,0 +1,39 @@
+---
+title: "Venue & Travel"
+subtitle: "{{< var conf.venue >}} · {{< var conf.city >}}"
+---
+
+## Conference Venue
+
+::: {.info-card}
+**{{< var conf.venue >}}**, {{< var conf.venue_detail >}}<br>
+{{< var conf.address_en >}}<br>
+<span lang="ko">{{< var conf.address_ko >}}</span>
+:::
+
+Show the Korean address above to taxi drivers for the easiest arrival.
+
+::: {.map-links}
+[[]{.bi .bi-map} Naver Map](https://map.naver.com/p/search/REPLACE_WITH_VENUE){.btn .btn-teal}
+[[]{.bi .bi-map} Kakao Map](https://map.kakao.com/?q=REPLACE_WITH_VENUE){.btn .btn-teal}
+[[]{.bi .bi-globe} Google Maps](https://www.google.com/maps/search/?api=1&query=REPLACE_WITH_VENUE){.btn .btn-teal}
+:::
+
+![Campus map](images/campus-map.png){.lightbox}
+
+## Getting There
+
+### From Incheon International Airport (ICN)
+- **Airport Railroad (AREX)** to Seoul Station, then subway — details TBA
+- **Airport Limousine Bus** — route TBA
+- **Taxi** — approx. 60–80 minutes depending on traffic
+
+### By Subway
+Nearest station: TBA (Line #, Exit #), then a 10-minute walk.
+
+## Travel Tips
+
+- **Navigation apps:** Naver Map and KakaoMap work best in Korea (English UI available).
+  Google Maps offers limited walking/driving directions here.
+- **Transit card:** T-money cards are sold at convenience stores and stations.
+- **Accommodation:** Recommended hotels near the venue — TBA.

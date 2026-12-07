@@ -1,0 +1,20 @@
+- name: "Speaker Name"
+  role: "Plenary Speaker"
+  affiliation: "University, Country"
+  photo: images/speakers/speaker1.jpg
+  talk: "Title of the plenary talk (TBA)"
+  bio: >
+    A short biography of the speaker goes here (about 80–120 words).
+
+- name: "Second Speaker"
+  role: "Plenary Speaker"
+  affiliation: "University, Country"
+  photo: images/speakers/speaker2.jpg
+  talk: "Title of the plenary talk (TBA)"
+  bio: >
+    A short biography of the speaker goes here.
+
+- name: "Featured Speaker"
+  role: "Featured Speaker"
+  affiliation: "University, Korea"
+  talk: "Title TBA"

@@ -1,0 +1,38 @@
+conf:
+  short: "KATE 2027"
+  name: "2027 KATE International Conference"
+  theme: "Conference Theme to Be Announced"
+  date: "July 2, 2027 (Friday)"
+  date_iso: "2027-07-02T09:00:00+09:00"
+  venue: "TBA University"
+  venue_detail: "Building TBA"
+  city: "Seoul, South Korea"
+  address_en: "Address TBA, Seoul, Republic of Korea"
+  address_ko: "주소 미정 (서울특별시 ○○구 ○○로 ○)"
+
+contact:
+  email: "kateconference2027@gmail.com"
+
+bank:
+  name_ko: "신한은행"
+  name_en: "Shinhan Bank"
+  account: "100-033-113817"
+  holder_ko: "사단법인 한국영어교육학회"
+  holder_en: "Korea Association of Teachers of English"
+
+links:
+  abstract_form: "https://forms.gle/REPLACE_ME"
+  registration_form: "https://forms.gle/REPLACE_ME"
+  program_pdf: "files/2027_KATE_Program.pdf"
+
+important_dates:
+  - label: "Call for Papers Opens"
+    date: "2027-02-01"
+  - label: "Abstract Submission Deadline"
+    date: "2027-04-20"
+  - label: "Notification of Acceptance"
+    date: "2027-05-10"
+  - label: "Early-Bird Registration Deadline"
+    date: "2027-06-04"
+  - label: "Conference Day"
+    date: "2027-07-02"

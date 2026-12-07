@@ -1,0 +1,61 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - CNAME
+    - assets/fonts/
+    - files/
+
+website:
+  title: "KATE 2027"
+  site-url: "https://kateconference27.com"
+  description: "2027 KATE International Conference — The Korea Association of Teachers of English"
+  favicon: images/favicon.png
+  open-graph: true
+  search: false
+  back-to-top-navigation: true
+  navbar:
+    logo: images/logo.png
+    title: "KATE 2027"
+    pinned: true
+    right:
+      - href: index.qmd
+        text: Home
+      - href: speakers.qmd
+        text: Speakers
+      - href: program.qmd
+        text: Program
+      - href: registration.qmd
+        text: Registration
+      - href: call-for-papers.qmd
+        text: Call for Papers
+      - href: venue.qmd
+        text: Venue & Travel
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    left: |
+      © 2027 The Korea Association of Teachers of English (KATE)
+    right:
+      - text: "kate.or.kr"
+        href: http://www.kate.or.kr
+      - text: "English Teaching"
+        href: https://journal.kate.or.kr/
+
+format:
+  html:
+    theme: [default, styles.scss]
+    css: assets/fonts.css
+    include-after-body: _includes/scripts.html
+    lang: en
+    toc: false
+    title-block-banner: true
+    link-external-newwindow: true
+    smooth-scroll: true
+    lightbox: true
+
+execute:
+  echo: false
+  warning: false
+  message: false
+  freeze: auto

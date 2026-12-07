@@ -1,0 +1,32 @@
+---
+title: "Speakers"
+subtitle: "Plenary & Featured Speakers"
+---
+
+```{r}
+#| column: page
+library(htmltools)
+sp <- yaml::read_yaml("data/speakers.yml")
+
+initials <- function(n) {
+  parts <- strsplit(trimws(n), "\\s+")[[1]]
+  toupper(substr(paste(substr(parts, 1, 1), collapse = ""), 1, 2))
+}
+
+card <- function(s) {
+  photo <- if (!is.null(s$photo) && file.exists(s$photo)) {
+    img(src = s$photo, alt = s$name, class = "speaker-photo")
+  } else {
+    div(class = "speaker-initials", initials(s$name))
+  }
+  div(class = "speaker-card",
+    photo,
+    span(class = "speaker-role", s$role),
+    h3(s$name),
+    p(class = "speaker-aff", s$affiliation),
+    if (!is.null(s$talk)) p(class = "speaker-talk", paste0("“", s$talk, "”")),
+    if (!is.null(s$bio)) tags$details(tags$summary("Biography"), p(s$bio)))
+}
+
+div(class = "speaker-grid", lapply(sp, card))
+```
